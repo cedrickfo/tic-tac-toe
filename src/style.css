@@ -1,0 +1,51 @@
+body {
+    font-family: Arial, sans-serif;
+    min-height: 100vh;
+    margin: 0;
+    display: flex;
+    /* justify-content: center;
+    align-items: center; */
+    background-color:blue;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+main {
+    text-align: center;
+}
+
+main section#jeu {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    grid-template-rows: repeat(3, 1fr);
+    gap: 2em;
+    margin: 2em 0;
+}
+
+main section#jeu .case {
+    font-size: 3em;
+   /* padding: 10px 15px; */
+
+   height: 100px;
+   width: 100px;
+    cursor: pointer;
+    border: 5px solid #e32929;
+    background-color: white;
+}
+
+main section#jeu .case:hover {
+    background-color: #276b78;
+}
+
+#message {
+    font-size: 1.3em;
+    font-weight: bold;
+    color: chartreuse;
+}
+
+#recommencer {
+    padding: 0.8em 1.5em;
+    font-size: 1em;
+    cursor: pointer;}
